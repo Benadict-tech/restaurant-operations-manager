@@ -1,0 +1,1 @@
+curl -- we send HTTP /delete/item_id as request -- it hits the uvicorn app running in port 8001, -- then it check the data structure -- then connection start for SQL in port 3306 - the delete query is called - the data got deleted in db - the connection to db closes - the sucess message is send to the curl at the end

@@ -12,15 +12,18 @@
 
 | # | Lesson | Status |
 |---|--------|--------|
-| 1 | Relational concepts & schema design | ⬜ |
-| 2 | SQL CRUD | ⬜ |
-| 3 | Filtering, sorting, aggregation | ⬜ |
-| 4 | Relationships & JOINs | ⬜ |
-| 5 | Transactions & indexes | ⬜ |
-| 6 | Python ↔ MySQL (PyMySQL), parameterized queries | ⬜ |
-| 7 | Wire real DB into FastAPI (still raw SQL) | ⬜ |
-| 8 | Why ORMs → SQLAlchemy models & sessions | ⬜ |
-| 9 | Alembic migrations | ⬜ |
+| 1 | Relational concepts & schema design | ✅ |
+| 2 | SQL CRUD | ✅ |
+| 3 | Filtering, sorting, aggregation | ✅ |
+| 4 | Relationships & JOINs | ✅ |
+| 5 | Transactions & indexes | ✅ |
+| 6 | Python ↔ MySQL (PyMySQL), parameterized queries | ✅ |
+| 7 | CRUD basics — system design view (memory ↔ SQL ↔ HTTP) | ✅ |
+| 8 | cURL basics — requests, headers & session_id | ✅ |
+| 9 | Basics of system design — the client → API → DB journey | ✅ |
+| 10 | Wire real DB into FastAPI (still raw SQL) | ✅ |
+| 11 | Why ORMs → SQLAlchemy models & sessions | ✅ |
+| 12 | Alembic migrations | ✅ |
 
 ## Completion Checklist
 

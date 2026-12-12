@@ -1,4 +1,8 @@
-# Phase 5 — Professional FastAPI Backend
+# Phase 5 — Professional FastAPI
+
+> Reminder: when covering `get_db()` dependencies (`yield` + `try/finally`),
+> call back to Phase 2 Lesson 7 — learner asked to connect the context-manager
+> generator pattern to this exact use case. Backend
 
 ## Learning Objectives
 
@@ -8,6 +12,14 @@
 - Pagination, filtering, sorting, file uploads, background tasks
 - async/await, CORS, env vars & config management
 - Database transactions across endpoints
+
+## Bonus Lessons (started early, on request)
+
+| # | Lesson | Status |
+|---|--------|--------|
+| 1 | Middleware — the door-check every request passes | ⬜ |
+| 2 | Sending OTP & email — generate, store, send, verify | ⬜ |
+| 3 | Payment gateway flow — order → gateway → webhook → fulfil | ⬜ |
 
 ## Completion Checklist
 

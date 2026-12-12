@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Burger",
+    "price": 250,
+    "stock": 5
+  },
+  {
+    "name": "Fries",
+    "price": 120,
+    "stock": 0
+  },
+  {
+    "name": "Shake",
+    "price": 180,
+    "stock": 3
+  }
+]
